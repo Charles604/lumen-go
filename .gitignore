@@ -1,0 +1,18 @@
+# Binários
+lumen_go
+*.exe
+*.out
+
+# Test/cache
+*.test
+coverage.out
+
+# IDEs
+.idea/
+.vscode/
+
+# Sistema
+.DS_Store
+
+# Logs
+*.log
